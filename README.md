@@ -42,6 +42,8 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 
 - [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md): Deterministic static security auditor for AI agents — JSON/ABI/GitHub-repo audits and deep ABI/repo prompt-injection & secret scanning via x402 on Base. Endpoints: /api/query ($0.01), /api/security-scan ($0.10), /api/address-risk ($0.02), /api/solana-token-audit ($0.05) and /api/market-pulse ($0.01) USDC per call. Operated by the x402-audit-api operator (GitHub [IVANLI2412](https://github.com/IVANLI2412)), affiliation disclosed.
 
+- [DARWIN Income](https://darwin-omega-wealth-swarm-jfzg.onrender.com/income): pay-per-call fraud and security intelligence for AI agents over x402 (USDC on Base, no API key). Remote MCP at `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/mcp` (Streamable HTTP) exposes 17 paid tools ($0.05–$5.00 USDC per tool call: `pack-head` $0.05 to `full-pack` $5.00; `initialize` and `tools/list` free); the free [HTTP catalog](https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/services) lists 6 utility services at $0.05–$0.10 USDC per call. [OpenAPI](https://darwin-omega-wealth-swarm-jfzg.onrender.com/openapi.json) · Affiliation: submitted by its operator, ryder777777.
+
 ## Community repositories
 
 - [Explorer source](https://github.com/X402blockchains/x402blockchain)
