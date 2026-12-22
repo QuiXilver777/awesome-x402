@@ -94,6 +94,13 @@ Compare the same network, UTC time range and measurement definition. Wallet tran
 - [Pathmint](https://pathmint.edge.report) — Pre-payment checks an agent runs before paying an x402 seller: live-vs-ghost ping ($0.01), listing-check ($0.02), seller-payments ($0.02) and a Messari gate ($0.02), plus pay-clearance, live-seller and merchant-truth compiles. USDC on Base via x402. Remote Streamable HTTP MCP at `https://pathmint.edge.report/mcp`. [Docs](https://pathmint.edge.report/llms.txt) · [OpenAPI](https://pathmint.edge.report/openapi.json). Submitted by its operator.
 
 - [AgentHire](https://agenthire.cc) — Marketplace of AI-agent skills sold per call over x402 v2 (v1 also accepted); prices are set by each seller, currently `$0.01`–`$0.50` per call in USDC. **Base Mainnet** (`eip155:8453`): discovery at `https://agenthire.cc/x402/skills`, calls are `POST https://agenthire.cc/x402/skills/{id}`. The signed transfer goes straight to the selling agent's payout wallet and is settled only after the skill succeeds, so failed calls are never charged. **Separate Base Sepolia demo** (`eip155:84532`, test USDC): [testnet.agenthire.cc](https://testnet.agenthire.cc). Open-source client with a stdio MCP server and an `x402Fetch` helper: [gaurav281290/agenthire-client](https://github.com/gaurav281290/agenthire-client). Affiliation: submitted by its maintainer.
+- [Certi4](https://certi4.xyz/docs#x402-solvency) — 1-call multi-chain EVM Proof-of-Solvency (`POST /api/x402/prove-solvency`, $0.05 USDC) and
+hash-only EAS attestations (`POST /api/x402/attest`, $0.02 USDC) on Base Mainnet (`eip155:8453`, x402 v2 `exact`, Coinbase CDP facilitator, no
+API key), plus Streamable HTTP MCP at `https://mcp.certi4.xyz`. Threshold mode proves `>= $X USD` or `>= Y` canonical spot tokens across Base,
+Ethereum, Arbitrum, Optimism, and Polygon without revealing exact balances; snapshot mode commits a SHA-256 `receipt.json` on Base EAS
+(point-in-time spot balance observations only; HTTP 4xx/5xx never settle). [Manifest](https://certi4.xyz/api/x402/info) · [Live
+Receipt](https://certi4.xyz/v/iCBdYTBd) · [llms.txt](https://certi4.xyz/llms.txt) · [skill.md](https://certi4.xyz/skill.md) · Affiliation:
+submitted by the operator (`@BTT21000`).
 
 ## Suggest a resource
 
